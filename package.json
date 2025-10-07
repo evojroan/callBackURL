@@ -1,0 +1,16 @@
+{
+  "name": "callbackapp",
+  "version": "1.0.0",
+  "description": "Callback 應用程式",
+  "main": "callbackapp.js",
+  "scripts": {
+    "start": "node callbackapp.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+  
